@@ -14,6 +14,8 @@
 
 ### 개발 이야기
 
+모바일 업데이트로 실행 파일이 8.93MB에서 3.31MB로 줄었습니다. 세로로 시작하면 가로 배경은 화면을 돌릴 때 불러옵니다. 새 타이틀 화면에서 언어를 선택하고 바로 시작해 보세요.
+
 떠 있는 발판 사이의 거리를 익힐 수 있도록 조준선과 실제 착지에 같은 물리 계산을 사용했습니다. 중력은 1.62 m/s²로 설정했고, 초당 120회 움직임을 계산합니다. Rust로 점프와 카메라 추적을, C++로 로켓과 유성의 불꽃을 구현해 WebAssembly로 묶었습니다. 서로 다른 속도로 흐르는 달 표면과 밤하늘, 우주인의 여섯 가지 자세를 Canvas 2D로 합성했습니다.
 
 ## A little astronaut on the Moon
@@ -25,6 +27,8 @@ A red flag flies on a distant ledge beyond the lunar base. Guide a tiny astronau
 - Your best run is ranked by stars collected, then by time. Pause to change languages or adjust graphics quality.
 
 ### Development
+
+The mobile update shrinks the playable file from 8.93 MB to 3.31 MB. Start in portrait and the game waits until you rotate your phone to decode the wide background. Choose your language on the redesigned title screen.
 
 The aiming arc and the landing check share the same trajectory calculation. The simulation runs at 120 steps per second under lunar gravity of 1.62 m/s². Rust handles ballistics and camera tracking, and C++ generates the rocket exhaust and meteor flames. Both run through WebAssembly. Canvas 2D combines six astronaut poses with layers of lunar terrain that move at different speeds.
 
